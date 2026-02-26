@@ -28,6 +28,6 @@ tower-http = { version = "0.6.8", features = ["trace"], default-features = false
 config = { version = "0.15.19", features = ["toml"], default-features = false }
 dirs = { version = "6.0.0", default-features = false }
 toml = { version = "0.9.8", features = ["display"], default-features = false }
-bytes = { version = "1.11.0", default-features = false }
+bytes = { version = "1.11.1", default-features = false }
 clap = { version = "4.5.54", default-features = false, features = ["derive", "std", "wrap_help"] }
 rust-ini = { version = "0.21.3", default-features = false }
